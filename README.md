@@ -21,6 +21,3 @@ A simple Arduino-based project for smart bicycle monitoring. This sensor display
 1. Clone this repository.
 2. Install the required libraries (see `libraries.txt`).
 3. Upload `sketch.ino` to your board.
-
-## License
-MIT
